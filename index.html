@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sắm Tết cùng Hồng Thủy · Gian hàng Xuân 2027</title>
+<meta name="description" content="Gian hàng Tết 2027 tuyển chọn: quà biếu, bánh mứt, trang trí, áo dài, đồ bếp… Mua trực tiếp tại Shopee.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Playfair+Display:wght@500;700&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+:root{--do:#a62e2c;--do-dam:#8d2526;--do-nau:#782522;--vang:#f1ca72;--vang-dam:#d4ad5b;--kem:#fffaf0;--kem2:#f5edda;--chu:#57231d;--phu:#856331;--vien:#ead8bf}
+body{margin:0;background:var(--kem);color:var(--chu);font:16px/1.6 "Be Vietnam Pro",system-ui,"Segoe UI",sans-serif}
+a{color:inherit}
+.wrap{max-width:1180px;margin:auto;padding:0 24px}
+.serif{font-family:"Playfair Display","Times New Roman",serif}
+
+/* Header */
+header{background:var(--do-dam);color:#fff4d7;position:sticky;top:0;z-index:20;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}
+.brand{font:bold 24px/1.1 "Playfair Display","Times New Roman",serif}
+.brand small{display:block;font:600 11px/1.6 system-ui,sans-serif;letter-spacing:2px;color:var(--vang)}
+.menu{display:flex;gap:22px}
+.menu a{text-decoration:none;font-size:14px;opacity:.9}
+.menu a:hover{opacity:1;text-decoration:underline}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1.1fr 1fr;background:var(--do);color:#fff5d5;border-radius:22px;overflow:hidden;align-items:stretch;margin-top:18px;position:relative}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 12% 18%,rgba(241,202,114,.22),transparent 40%),radial-gradient(circle at 80% 90%,rgba(241,202,114,.12),transparent 45%);pointer-events:none}
+.copy{padding:48px 44px;position:relative}
+.eyebrow{letter-spacing:2px;text-transform:uppercase;font-size:12px;font-weight:700}
+h1{font:normal clamp(40px,6vw,72px)/1.08 "Playfair Display","Times New Roman",serif;margin:18px 0}
+h2{font:normal clamp(28px,3.4vw,36px)/1.2 "Playfair Display","Times New Roman",serif;margin:4px 0 8px}
+p{margin:8px 0 18px}
+.principles{margin:18px 0 26px;color:#ffe7ab;font-size:15px;line-height:1.9;list-style:none;padding:0}
+.btn{display:inline-block;background:var(--vang);color:#64261e;border:0;border-radius:10px;padding:13px 22px;text-decoration:none;font-weight:700;cursor:pointer;font-size:15px;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(0,0,0,.15)}
+.btn.ghost{background:transparent;color:#fff5d5;border:1px solid rgba(255,245,213,.6);margin-left:8px}
+.portrait-box{position:relative;min-height:440px;background:linear-gradient(160deg,#c0413a,#7d1f20)}
+.portrait-box img{width:100%;height:100%;object-fit:cover;object-position:center 45%;display:block;position:absolute;inset:0}
+.portrait-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#ffe7ab;text-align:center;padding:24px;border-left:1px dashed rgba(255,231,171,.35)}
+.portrait-ph span{font-size:64px;line-height:1}
+.portrait-ph em{font-style:normal;font-size:14px;opacity:.85}
+
+/* Trust strip */
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.trust div{background:#fffefa;border:1px solid var(--vien);border-radius:14px;padding:16px 18px;display:flex;gap:12px;align-items:center}
+.trust b{display:block;font-size:15px}
+.trust span{font-size:26px}
+.trust small{color:var(--phu);font-size:13px}
+
+/* Sections */
+.section{margin-top:44px}
+.featured{background:var(--kem2);border:1px solid #e5d2a9;border-radius:20px;padding:24px}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.quick button,.category{font:inherit;font-weight:600;border:1px solid #d7b677;border-radius:999px;background:white;color:var(--chu);padding:9px 14px;cursor:pointer;transition:background .15s}
+.quick button:hover,.category:hover{background:#fff3d6}
+.categories{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.category{display:flex;gap:7px;align-items:center;font-size:14px}
+.category span{font-size:18px}
+.category i{font-style:normal;font-weight:400;color:var(--phu);font-size:12px}
+.category.on{background:var(--do-dam);color:#fff4d7;border-color:var(--do-dam)}
+.category.on i{color:#ffe7ab}
+
+/* Grid & cards */
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.featured .grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.group-title,.empty{grid-column:1/-1}
+.group-title{font:normal 27px "Playfair Display","Times New Roman",serif;border-bottom:2px solid var(--vang-dam);padding-bottom:10px;margin:18px 0 0;display:flex;justify-content:space-between;align-items:baseline}
+.group-title small{font:13px system-ui,sans-serif;color:var(--phu)}
+.empty{padding:36px;text-align:center;background:#f6ebd7;border-radius:13px;color:#785340}
+.item{border:1px solid var(--vien);border-radius:14px;background:white;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.item:hover{box-shadow:0 10px 24px rgba(120,37,34,.12);transform:translateY(-2px)}
+.item .ph{position:relative;aspect-ratio:1;background:#fff}
+.item img{width:100%;height:100%;object-fit:cover;display:block}
+.featured .item img{object-fit:contain}
+.tag-top{position:absolute;top:8px;left:8px;background:var(--do-dam);color:#fff4d7;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px}
+.item .body{flex:1;display:flex;flex-direction:column;padding:14px;gap:6px}
+.item .cat{font-size:12px;color:var(--phu)}
+.item h3{margin:0;font-size:16px;line-height:1.4}
+.featured .item h3{font-size:15px}
+.item .meta{font-size:13px;margin:0;color:#6d4a3c}
+.item .seller{font-size:13px;margin:0;color:#8a6a58}
+.item .desc{font-size:12.5px;margin:0;color:#8a6a58;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.item .badge{font-size:12px;color:var(--phu)}
+.item strong{font-size:22px;color:#9b2c2c;line-height:1.2}
+.featured .item strong{font-size:19px}
+.item .buy{margin-top:auto;text-align:center;background:#982b2e;color:white;font-size:14px;padding:10px 6px;border-radius:9px}
+.item .buy.off{background:#e9dccb;color:#8a6a58;cursor:not-allowed;transform:none;box-shadow:none}
+.fallback{font-size:12px;color:#785340}
+.fallback summary{cursor:pointer;text-decoration:underline}
+.fallback input{display:block;width:100%;font-size:12px;padding:6px;margin:7px 0;border:1px solid #e0c9a6;border-radius:6px}
+.fallback button{border:1px solid #d7b677;border-radius:6px;background:#fff8e9;color:var(--chu);padding:6px 9px;cursor:pointer}
+.fallback small{display:block;line-height:1.4;margin-top:5px;overflow-wrap:anywhere}
+
+/* Tools */
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 8px}
+.tools input,.tools select{padding:12px;border:1px solid #e0c9a6;border-radius:9px;font:inherit;background:white;color:inherit}
+.tools input{flex:1;min-width:200px}
+#count{font-weight:600;color:var(--phu);margin:6px 0 14px}
+
+/* Yến sào Gia Tường */
+.yen{margin-top:44px;background:linear-gradient(160deg,#621C24,#3f1117);color:#fff4e0;border-radius:22px;padding:30px 26px;position:relative;overflow:hidden}
+.yen::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 90% 0%,rgba(241,202,114,.22),transparent 45%);pointer-events:none}
+.yen .eyebrow{color:var(--vang)}
+.yen h2{color:#fff4e0}
+.yen p.lead{color:#f3dcc0;max-width:760px}
+.yen-tags{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 20px}
+.yen-tags span{border:1px solid rgba(241,202,114,.5);border-radius:999px;padding:6px 12px;font-size:13px;color:#ffe7ab}
+.yen .grid{grid-template-columns:repeat(4,minmax(0,1fr));position:relative}
+.yen .item{border-color:rgba(241,202,114,.35);color:var(--chu)}
+.yen .item .cat{color:#9b6b2f}
+.yen .item strong{color:#621C24}
+.yen .item .buy{background:var(--vang);color:#4a1219}
+.yen .tag-top{background:#621C24}
+.yen .foot{font-size:13px;color:#e8c9a4;margin:16px 0 0;position:relative}
+.yen .foot a{color:var(--vang)}
+@media(max-width:980px){.yen .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.yen{padding:20px 14px}.yen .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Steps & notice */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.steps div{background:#fffefa;border:1px solid var(--vien);border-radius:14px;padding:18px}
+.steps b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--do);color:#fff4d7;margin-bottom:6px}
+.notice{border-left:4px solid #bf8a36;background:#f5e8cc;padding:20px 22px;border-radius:10px;margin:40px 0}
+.notice p{margin:4px 0 14px}
+.notice p:last-child{margin-bottom:0}
+
+footer{background:var(--do-nau);color:#fff4d7;margin-top:20px}
+footer .wrap{padding:30px 24px;display:grid;grid-template-columns:1.2fr 1fr;gap:20px}
+footer p{margin:4px 0;font-size:14px}
+footer a{text-decoration:none}
+.totop{position:fixed;right:16px;bottom:16px;background:var(--do-dam);color:#fff4d7;border:0;border-radius:50%;width:46px;height:46px;font-size:20px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.2);display:none}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b98736;outline-offset:3px}
+
+@media(max-width:980px){.featured .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){
+ .wrap{padding:0 14px}
+ .menu{display:none}
+ .hero{grid-template-columns:1fr}
+ .copy{padding:30px 24px}
+ .portrait-box{min-height:380px}
+ .portrait-ph{border-left:0;border-top:1px dashed rgba(255,231,171,.35)}
+ .trust,.steps{grid-template-columns:1fr}
+ .featured{padding:14px}
+ .grid,.featured .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .item .body{padding:10px}
+ .item h3{font-size:14px}
+ .item strong{font-size:18px}
+ .item .buy{font-size:12.5px}
+ .item .desc{display:none}
+ .tools select{flex:1 1 45%}
+ footer .wrap{grid-template-columns:1fr}
+ .btn.ghost{margin:10px 0 0}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <nav>
+   <div class="brand">Tết cùng Hồng Thủy<small>GIAN HÀNG AFFILIATE • XUÂN 2027</small></div>
+   <div class="menu">
+    <a href="#yen">Yến sào Gia Tường</a><a href="#goiy">Gợi ý</a><a href="#nhom">Danh mục</a><a href="#shop">Khám phá gian hàng</a><a href="#cach-mua">Cách mua</a>
+   </div>
+  </nav>
+ </div>
+</header>
+
+<main class="wrap">
+ <!-- HERO -->
+ <section class="hero">
+  <div class="copy">
+   <div class="eyebrow">Xuân ấm áp • Tết sum vầy</div>
+   <h1>Sắm Tết<br>cùng Thủy nhé!</h1>
+   <p>Tết đủ đầy – Trao yêu thương. Thủy mong giúp bạn tiết kiệm thời gian sắm Tết với những món đồ đẹp, thiết thực cho gia đình.</p>
+   <ul class="principles">
+    <li>✦ Ưu tiên nhà bán uy tín</li>
+    <li>✦ Chọn lọc theo phản hồi thực tế</li>
+    <li>✦ Mua trực tiếp tại nền tảng</li>
+   </ul>
+   <a class="btn" href="#goiy">Xem 11 món gợi ý</a><a class="btn ghost" href="#shop">Xem cả gian hàng</a>
+  </div>
+  <!-- ẢNH ĐẠI DIỆN: chép ảnh vào images/chan-dung.jpg là tự hiện -->
+  <div class="portrait-box">
+   <div class="portrait-ph"><span>🌸</span><b>Ảnh đại diện</b><em>Sẽ cập nhật sau</em></div>
+   <img src="images/chan-dung.jpg" alt="Đội ngũ Du lịch sinh thái Gia Phước tại cổng chào" onerror="this.remove()">
+  </div>
+ </section>
+
+ <div class="trust">
+  <div><span>🏪</span><p style="margin:0"><b>Nhà bán uy tín</b><small>Ưu tiên Mall, shop đánh giá cao</small></p></div>
+  <div><span>⭐</span><p style="margin:0"><b>Chọn theo phản hồi thật</b><small>Xem sao, lượt bán trước khi đưa lên</small></p></div>
+  <div><span>🛒</span><p style="margin:0"><b>Mua tại nền tảng</b><small>Thanh toán, giao hàng do Shopee/TikTok Shop</small></p></div>
+ </div>
+
+ <!-- YẾN SÀO GIA TƯỜNG (sản phẩm của chị) -->
+ <section class="yen" id="yen">
+  <div class="eyebrow">Sản phẩm của Thủy • Yến sào Gia Tường</div>
+  <h2>Yến sào Gia Tường – quà Tết cho người thương</h2>
+  <p class="lead">Tổ yến thiên nhiên 100%, làm sạch lông và tạp chất thủ công tại Vĩnh Bình, Đồng Tháp. Yến là thực phẩm bổ sung dinh dưỡng, không phải thuốc. Bấm “Mua ngay” để đặt hàng trực tiếp trên website Gia Tường.</p>
+  <div class="yen-tags"><span>✦ Chứng nhận ISO 22000:2018</span><span>✦ Làm sạch thủ công</span><span>✦ Tư vấn Zalo 0972 461 823</span></div>
+  <div id="yen-list" class="grid"></div>
+  <p class="foot">Giá theo bảng giá tháng 10/2026 trên <a href="https://yensaogiatuong.com/#san-pham" target="_blank" rel="noopener">yensaogiatuong.com</a>, đơn vị 100 gram. Loại và tình trạng hàng được xác nhận khi đặt.</p>
+ </section>
+
+ <!-- GỢI Ý 11 MÓN -->
+ <section class="section featured" id="goiy">
+  <div class="eyebrow">Gợi ý mua sắm</div>
+  <h2>11 món đáng cân nhắc cho Tết</h2>
+  <p>Quà biếu, đồ đón khách và trang trí theo ngân sách. Giá tham khảo, kiểm tra đánh giá và giá mới nhất tại Shopee.</p>
+  <div class="quick">
+   <button data-budget="300000">Quà và đồ Tết dưới 300.000đ</button>
+   <button data-category="Quà biếu Tết">Quà biếu</button>
+   <button data-category="Trang trí Tết">Trang trí nhà</button>
+   <button data-category="Thời trang Tết">Áo dài Tết</button>
+  </div>
+  <div id="featured" class="grid"></div>
+ </section>
+
+ <!-- DANH MỤC -->
+ <section class="section" id="nhom">
+  <div class="eyebrow">Chọn theo nhu cầu</div>
+  <h2>Tết này, mình sắm gì?</h2>
+  <div id="categories" class="categories"></div>
+ </section>
+
+ <!-- GIAN HÀNG -->
+ <section class="section" id="shop">
+  <h2>Gian hàng tuyển chọn</h2>
+  <p>Tìm sản phẩm phù hợp cho mùa Tết của bạn. Giá tham khảo có thể thay đổi.</p>
+  <div class="tools">
+   <input id="search" type="search" placeholder="Tìm đồ Tết… (vd: mứt, áo dài, lì xì)" aria-label="Tìm sản phẩm">
+   <select id="filter" aria-label="Danh mục"></select>
+   <select id="platform" aria-label="Nền tảng"><option value="all">Mọi nền tảng</option><option>Shopee</option><option>TikTok Shop</option></select>
+   <select id="sort" aria-label="Sắp xếp"><option value="default">Thủy đề xuất</option><option value="asc">Giá thấp đến cao</option><option value="desc">Giá cao đến thấp</option><option value="rating">Đánh giá cao</option><option value="sold">Bán chạy</option></select>
+   <button class="btn" id="reset" type="button">Xóa bộ lọc</button>
+  </div>
+  <p id="count" aria-live="polite"></p>
+  <div id="results" class="grid"></div>
+ </section>
+
+ <!-- CÁCH MUA -->
+ <section class="section" id="cach-mua">
+  <div class="eyebrow">Đơn giản 3 bước</div>
+  <h2>Cách mua hàng</h2>
+  <div class="steps">
+   <div><b>1</b><p style="margin:0"><strong>Chọn món đồ Tết</strong><br>Lọc theo danh mục, ngân sách hoặc gõ tên món cần tìm.</p></div>
+   <div><b>2</b><p style="margin:0"><strong>Bấm “Mua ngay”</strong><br>Trang Shopee hoặc TikTok Shop của món đó sẽ mở ra.</p></div>
+   <div><b>3</b><p style="margin:0"><strong>Đặt hàng tại nền tảng</strong><br>Kiểm tra giá, phân loại, đánh giá mới nhất rồi thanh toán.</p></div>
+  </div>
+  <div class="notice">
+   <strong>Cách mua hàng</strong>
+   <p>Chọn món đồ Tết, bấm nút xem tại Shopee hoặc TikTok Shop, rồi đặt hàng và thanh toán trực tiếp tại nền tảng bán. Gian hàng không nhận thanh toán, không giao hàng và không yêu cầu cung cấp thông tin cá nhân.</p>
+   <strong>Minh bạch tiếp thị liên kết</strong>
+   <p>Hồng Thủy có thể nhận hoa hồng từ đơn hàng đủ điều kiện qua liên kết giới thiệu. Giá, khuyến mãi, vận chuyển và đổi trả do bên bán quyết định; vui lòng kiểm tra tại nơi mua.</p>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div>
+   <div class="brand">Tết cùng Hồng Thủy</div>
+   <p>Chúc bạn và gia đình một mùa xuân bình an, hạnh phúc.</p>
+  </div>
+  <div>
+   <p>📞 Chị Thủy: <a href="tel:0972461823">0972 461 823</a> · Anh Danh: <a href="tel:0907393267">0907 393 267</a></p>
+   <p>📍 Ấp Thạnh Lạc Đông, xã Vĩnh Bình, tỉnh Đồng Tháp</p>
+  </div>
+ </div>
+</footer>
+<button class="totop" id="totop" aria-label="Lên đầu trang">↑</button>
+
+<script src="products.js"></script>
+<script src="yen.js"></script>
+<script>
+const CATS=[['Trang trí Tết','🏮','Đèn lồng, hoa, câu đối'],['Bánh mứt & hạt','🍬','Món ngon ngày xuân'],['Quà biếu Tết','🎁','Trao gửi yêu thương'],['Bao lì xì','🧧','Gửi lời chúc may mắn'],['Đồ gia dụng','🍵','Tổ ấm tươm tất'],['Thời trang Tết','🌸','Diện đẹp đón xuân'],['Thực phẩm','🍜','Mâm cơm sum vầy'],['Gia vị','🧂','Bếp nhà tròn vị'],['Trà, cà phê & đồ uống','☕','Mời khách ngày xuân'],['Nhà bếp','🍳','Bếp gọn tiện nghi'],['Làm đẹp','🌷','Rạng rỡ đầu năm'],['Chăm sóc tóc','💇','Tươm tất đón Tết'],['Sức khỏe & Quà biếu','🎁','Quà tặng gia đình'],['Mẹ & Bé','🧸','Chăm sóc gia đình'],['Đồ chơi & Sách','📚','Niềm vui ngày nghỉ'],['Du lịch','🧳','Du xuân'],['Điện tử','🔌','Tiện ích mỗi ngày']];
+// 11 món gợi ý (theo đúng thứ tự trang mẫu)
+const PICKS=['ao-dai-gia-dinh-tho-tam','richy-vuong-tai','ao-dai','shan-tuyet','decal-tet','mut-gung','kenju','mai-dao-95','ly-luminarc','lixi-nifoki','hat-dieu'];
+
+const P=window.products;
+const $=s=>document.querySelector(s);
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+const vnd=n=>n.toLocaleString('vi-VN')+'đ';
+const priceText=p=>p.priceLabel||(p.price!=null?(p.pricePrefix||'')+vnd(p.price):'Xem giá tại nơi bán');
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+const hasLink=p=>/^https:\/\//.test(p.link||'');
+
+function fallback(url){
+ const w=el('details','fallback');w.append(el('summary',null,'Không mở được? Sao chép link'));
+ const f=el('input');f.type='text';f.readOnly=true;f.value=url;f.setAttribute('aria-label','Đường dẫn tiếp thị liên kết');f.onclick=()=>f.select();
+ const b=el('button',null,'Sao chép link');b.type='button';
+ const n=el('small',null,'Dán link vào Safari hoặc Chrome để xem.');n.setAttribute('aria-live','polite');
+ b.onclick=async()=>{try{await navigator.clipboard.writeText(url);n.textContent='Đã sao chép. Hãy dán vào Safari hoặc Chrome.'}catch{f.focus();f.select();n.textContent='Hãy chọn và sao chép đường dẫn ở trên.'}};
+ w.append(f,b,n);return w;
+}
+function buyButton(p,label){
+ if(hasLink(p)){const a=el('a','btn buy',label);a.href=p.link;a.target='_blank';a.rel='sponsored noopener noreferrer';return [a,fallback(p.link)]}
+ const s=el('span','btn buy off','Link sắp cập nhật');s.setAttribute('aria-disabled','true');return [s];
+}
+function card(p,featured){
+ const a=el('article','item');a.dataset.id=p.id;
+ const ph=el('div','ph');const img=el('img');img.src=p.image;img.alt=p.name;img.loading='lazy';ph.append(img);
+ if(p.soldLabel&&/\+/.test(p.soldLabel)&&p.sold>=10000)ph.append(el('span','tag-top','Bán chạy'));
+ a.append(ph);
+ const d=el('div','body');
+ d.append(el('span','cat',featured?p.category:p.category+' • '+p.platform), el('h3',null,p.name));
+ const meta=[];if(p.rating!=null)meta.push('★ '+p.rating);if(p.sold!=null)meta.push('Đã bán '+(p.soldLabel||p.sold.toLocaleString('vi-VN')));
+ if(meta.length)d.append(el('p','meta',meta.join(' · ')));
+ if(!featured&&p.seller)d.append(el('p','seller',p.seller));
+ if(!featured&&p.description)d.append(el('p','desc',p.description));
+ if(p.badge)d.append(el('span','badge',p.badge));
+ d.append(el('strong',null,priceText(p)));
+ d.append(...buyButton(p,featured?'Xem trên '+p.platform:'Mua ngay · '+p.platform));
+ a.append(d);return a;
+}
+
+// Yến sào Gia Tường
+for(const y of (window.yenProducts||[])){
+ const a=el('article','item');const ph=el('div','ph');const img=el('img');img.src=y.image;img.alt=y.name;img.loading='lazy';ph.append(img);
+ if(y.hot)ph.append(el('span','tag-top','Gợi ý quà Tết'));a.append(ph);
+ const d=el('div','body');d.append(el('span','cat',y.group+' • Gia Tường'),el('h3',null,y.name),el('p','seller',y.note),el('strong',null,y.price?vnd(y.price)+' / 100g':'Liên hệ để biết giá'));
+ const b=el('a','btn buy',y.price?'Mua ngay · Gia Tường':'Xem & đặt · Gia Tường');b.href=window.YEN_LINK;b.target='_blank';b.rel='noopener';d.append(b);
+ a.append(d);$('#yen-list').append(a);
+}
+
+// Gợi ý
+for(const key of PICKS){const p=P.find(x=>x.image==='images/'+key+'.jpg');if(p)$('#featured').append(card(p,true))}
+
+// Danh mục
+const filter=$('#filter'),search=$('#search'),platform=$('#platform'),sort=$('#sort'),results=$('#results');
+const countOf=c=>P.filter(p=>p.category===c).length;
+for(const c of ['Tất cả',...CATS.map(x=>x[0])])filter.add(new Option(c,c));
+for(const [name,icon,desc] of CATS){
+ const b=el('button','category');b.type='button';b.title=desc;b.dataset.cat=name;
+ b.append(el('span',null,icon),el('strong',null,name),el('i',null,'('+countOf(name)+')'));
+ b.onclick=()=>{budget=null;filter.value=name;render();$('#shop').scrollIntoView()};
+ $('#categories').append(b);
+}
+
+let budget=null;
+function render(){
+ const q=norm(search.value.trim());
+ const list=P.filter(p=>(budget===null||p.price<=budget)&&(filter.value==='Tất cả'||p.category===filter.value)&&(platform.value==='all'||p.platform===platform.value)&&norm(p.name+' '+p.category+' '+(p.seller||'')+' '+(p.description||'')).includes(q));
+ const field={asc:'price',desc:'price',rating:'rating',sold:'sold'}[sort.value];
+ if(field)list.sort((a,b)=>a[field]==null?(b[field]==null?0:1):b[field]==null?-1:sort.value==='asc'?a[field]-b[field]:b[field]-a[field]);
+ results.replaceChildren();
+ $('#count').textContent=list.length+' sản phẩm'+(budget!==null?' dưới hoặc bằng '+vnd(budget):'');
+ document.querySelectorAll('.category').forEach(b=>b.classList.toggle('on',b.dataset.cat===filter.value));
+ if(!list.length){results.append(el('div','empty',search.value||filter.value!=='Tất cả'||platform.value!=='all'?'Chưa có sản phẩm phù hợp với bộ lọc.':'Gian hàng đang tuyển chọn sản phẩm. Mời bạn ghé lại sau nhé!'));return}
+ const groups=filter.value==='Tất cả'&&sort.value==='default'?[...new Set(list.map(p=>p.category))].map(c=>[c,list.filter(p=>p.category===c)]):[['',list]];
+ for(const [g,items] of groups){
+  if(g){const t=el('h3','group-title',g);t.append(el('small',null,items.length+' món'));results.append(t)}
+  for(const p of items)results.append(card(p,false));
+ }
+}
+search.oninput=render;filter.onchange=()=>{budget=null;render()};platform.onchange=render;sort.onchange=render;
+$('#reset').onclick=()=>{budget=null;search.value='';filter.value='Tất cả';platform.value='all';sort.value='default';render()};
+document.querySelectorAll('.quick button').forEach(b=>b.onclick=()=>{search.value='';platform.value='all';sort.value='default';budget=b.dataset.budget?Number(b.dataset.budget):null;filter.value=b.dataset.category||'Tất cả';render();$('#shop').scrollIntoView()});
+render();
+
+const toTop=$('#totop');addEventListener('scroll',()=>toTop.style.display=scrollY>800?'block':'none');toTop.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+</script>
+</body>
+</html>
