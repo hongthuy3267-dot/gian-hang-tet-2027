@@ -33,3 +33,4 @@ Tất cả vẫn là link GỐC, chưa tính hoa hồng — cần đổi qua Sho
 ## Cập nhật 22/12/2026 – Trang đã lên mạng
 - Link trang cho khách: https://hongthuy3267-dot.github.io/gian-hang-tet-2027/ (GitHub Pages, tự cập nhật mỗi lần đẩy code mới lên nhánh main).
 - Vercel: chưa xuất bản (mã đăng nhập Vercel hết hạn 2 lần vì Chrome chậm).
+- 22/12/2026: đã đổi nốt 10 link còn lại → 120/120 sản phẩm đều là link hoa hồng của chị (đã kiểm tra từng link trỏ đúng món).
