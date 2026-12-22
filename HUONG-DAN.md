@@ -29,3 +29,7 @@ Tất cả vẫn là link GỐC, chưa tính hoa hồng — cần đổi qua Sho
 - Link affiliate: 110/120 món đã là link hoa hồng của chị (s.shopee.vn, tạo bằng Custom Link trong tài khoản Shopee Affiliate của chị; em đã kiểm tra từng link trỏ đúng món). 10 món còn link gốc vì Shopee tự đăng xuất giữa chừng: 1049923817/19094143072, 1732050972/53405648274, 1340437388/28258985812, 240812823/42519647685, 1175585681/51461245064, 39637719/28412576477, 76957929/9638189922, 1292702687/51600554581, 804807324/25780513521, 1796015519/57760307848.
 - Mục "Yến sào Gia Tường" (file `yen.js`, ảnh `images/yen/`): 13 sản phẩm, giá và ảnh lấy đúng từ yensaogiatuong.com (bảng giá tháng 10/2026). Nút "Mua ngay" mở https://yensaogiatuong.com/#san-pham.
 - Mã nguồn: https://github.com/hongthuy3267-dot/gian-hang-tet-2027
+
+## Cập nhật 22/12/2026 – Trang đã lên mạng
+- Link trang cho khách: https://hongthuy3267-dot.github.io/gian-hang-tet-2027/ (GitHub Pages, tự cập nhật mỗi lần đẩy code mới lên nhánh main).
+- Vercel: chưa xuất bản (mã đăng nhập Vercel hết hạn 2 lần vì Chrome chậm).
